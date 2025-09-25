@@ -1,3 +1,102 @@
-hellooooo
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Adobe is dark patterning me</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background-color: #111;
+      color: #fff;
+    }
+
+    header {
+      background: #d21f3c;
+      padding: 2rem;
+      text-align: center;
+      font-size: 2rem;
+      font-weight: bold;
+      color: white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .container {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 2rem;
+      padding: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background-color: #1e1e1e;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+      overflow: hidden;
+      width: 300px;
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .textbox {
+      padding: 1rem;
+      font-size: 0.95rem;
+      background-color: #2c2c2c;
+      border-top: 1px solid #444;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      color: #aaa;
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 960px) {
+      .container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>Adobe is dark patterning me</header>
+
+  <div class="container">
+    <div class="card">
+      <img src="screenshot1.png" alt="Step 1 Screenshot" />
+      <div class="textbox">
+        Step 1: Adobe warns you'll lose access, edit capabilities, and Acrobat features. Standard fear-based tactic.
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="screenshot2.png" alt="Step 2 Screenshot" />
+      <div class="textbox">
+        Step 2: Surprise! Here come the desperate retention offers — 60 days free, 25% off, or just switch to a cheaper plan.
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="screenshot3.png" alt="Final Offer Screenshot" />
+      <div class="textbox">
+        Final page: Adobe’s "best offer" is still a trap — cancel after 14 days and they’ll charge you half the annual cost.
+      </div>
+    </div>
+  </div>
+
+  <footer>Exposing dark patterns one screenshot at a time.</footer>
+</body>
+</html>
+
 
 
